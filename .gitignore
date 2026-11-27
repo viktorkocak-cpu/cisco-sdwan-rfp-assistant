@@ -4,3 +4,5 @@ __pycache__/
 .streamlit/secrets.toml
 results.md
 data/*.pdf
+
+*.zip

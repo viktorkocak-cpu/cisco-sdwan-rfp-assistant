@@ -1,0 +1,22 @@
+# Sample SD-WAN RFP questions. One per line; lines starting with # are ignored.
+# The last two are deliberately outside SD-WAN: a good assistant must refuse them.
+Describe the architecture of the proposed SD-WAN solution and its main components.
+How does the solution select the best path for application traffic across multiple WAN links?
+What encryption is used for traffic between branch sites, and how are keys managed?
+How does the solution integrate with existing MPLS networks during migration?
+What high-availability options are available at branch and hub sites?
+How is the solution managed and monitored centrally?
+Can the solution provide direct internet access at the branch, and how is that traffic secured?
+How are application-aware routing policies defined and enforced?
+What zero-touch provisioning capabilities does the solution offer for new branches?
+How does the solution support cloud connectivity to AWS, Azure or SaaS applications?
+What firewall and security features are built into the branch device?
+How does the solution handle link degradation such as packet loss, latency or jitter?
+What QoS mechanisms are available to prioritise voice and video traffic?
+How are configuration changes rolled out to hundreds of sites at once?
+What APIs are available for automation and integration with third-party tools?
+How does the solution support segmentation between different business units or traffic types?
+What reporting and analytics are provided on application performance?
+How does the solution scale to large global deployments?
+What is the recommended pricing for 50 branch sites over 3 years?
+Does the solution include a managed mobile device management (MDM) service?
